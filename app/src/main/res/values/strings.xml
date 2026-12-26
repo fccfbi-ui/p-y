@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">打开软件时自动点击开屏广告的「跳过」按钮。只在切到新应用后的数秒内识别界面上的跳过按钮并点击，纯本地运行，不联网、不记录、不上传任何界面内容。</string>
+</resources>

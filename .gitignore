@@ -1,0 +1,19 @@
+# 签名密钥（绝不入库）
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# 构建产物
+build/
+*.apk
+*.aab
+*.idsig
+*.class
+*.dex
+
+# 本地 / 系统文件
+.DS_Store
+.idea/
+*.iml
+.gradle/

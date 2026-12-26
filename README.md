@@ -1,3 +1,16 @@
+# 凡哥工具集 · Android 纯净工具
+
+无广告、无会员、无统计，纯本地运行的 Android 小工具。
+
+| 项目 | 版本 | 说明 | 下载 |
+|---|---|---|---|
+| [自动跳过 SkipAd](#skipad--自动跳过) | v1.2 | 开屏广告自动跳过，无障碍识别点击，零权限 | [Release v1.2](https://github.com/fccfbi-ui/p-y/releases/tag/v1.2) |
+| [音乐剪辑工具](music-editor/README.md) | v1.5 | 49 项音频/视频处理，双针选段，默认保存 MP3 到 Music 文件夹 | [Release music-editor-v1.5](https://github.com/fccfbi-ui/p-y/releases/tag/music-editor-v1.5) |
+
+> 凡哥专用QQ.115522455
+
+---
+
 # SkipAd · 自动跳过
 
 ![Version](https://img.shields.io/badge/version-1.2-blue)

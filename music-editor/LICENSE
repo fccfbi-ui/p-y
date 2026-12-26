@@ -1,0 +1,16 @@
+Copyright (c) 2026 FBI. All Rights Reserved.
+
+本仓库自有代码（app/src/main/java/com/fbi/musiceditor/、test/、build.sh 及文档）
+保留所有权利。未经版权所有者书面许可，不得复制、修改、分发、再授权或用于
+商业用途。公开展示仅供查看与个人下载使用 Release 中的 APK。
+
+凡哥专用QQ.115522455
+
+Third-party components
+-----------------------
+This project includes jump3r 1.0.5 (a pure-Java port of LAME) under
+app/src/main/java/de/sciss/jump3r/, which is licensed under the GNU Lesser
+General Public License v2.1 or later (LGPL-2.1+). The full license text is in
+libs/LGPL-2.1.txt and attribution details are in libs/JUMP3R-NOTICE.txt.
+The LGPL terms apply to that component only and do not change the
+All-Rights-Reserved status of the project's own code.

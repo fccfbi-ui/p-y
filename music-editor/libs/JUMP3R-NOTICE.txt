@@ -1,0 +1,6 @@
+MP3 编码器：jump3r 1.0.5（LAME 的纯 Java 移植，作者 de.sciss / Ken Handel 等）
+来源：Maven Central de.sciss:jump3r:1.0.5（jump3r-1.0.5.jar / -sources.jar，2026-12-26 下载核对）
+许可证：LGPL v2.1+（pom 声明；全文见同目录 LGPL-2.1.txt）
+使用方式：源码 vendored 到 app/src/main/java/de/sciss/jump3r/{mp3,mpg}/（未改动），
+未使用其 lowlevel.LameEncoder（依赖 javax.sound，安卓没有），包装层 Mp3.java 自行编写。
+按 LGPL，本库源码随项目保留，修改/替换该库不影响其余代码授权。
